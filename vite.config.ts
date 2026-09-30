@@ -7,7 +7,6 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   plugins: [
     tanstackStart({
-      target: "cloudflare-pages",
       server: { entry: "server" },
     }),
     viteReact(),
