@@ -1,5 +1,4 @@
 name = "welltwinai"
-account_id = "c4c8e9a69f421bd718d3a80f07b14975"
 compatibility_date = "2024-09-23"
 compatibility_flags = ["nodejs_compat"]
 pages_build_output_dir = "dist/client"
