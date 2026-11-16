@@ -1,4 +1,4 @@
-# WellTwin AI
+# WellTwin AI - SIH
 
 WellTwin AI is a prototype and command center dashboard for simulating and monitoring a reduced-order digital twin for well operations. This application is built as a fully functional demonstrator that runs entirely in the browser without requiring a backend server.
 
